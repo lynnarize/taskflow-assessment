@@ -9,8 +9,8 @@
 
 INSERT INTO users (name, email, password_hash, role)
 VALUES
-  ('Admin User', 'admin@example.com', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ADMIN'),
-  ('Alex Member', 'member@example.com', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'MEMBER')
+  ('Admin User', 'admin@example.com', '$2a$10$lBXtmEv8dmrC/CJBHzay4OqUWPwD7k.ZmxECn5OweEy3frmYr4M0a', 'ADMIN'),
+  ('Alex Member', 'member@example.com', '$2a$10$lBXtmEv8dmrC/CJBHzay4OqUWPwD7k.ZmxECn5OweEy3frmYr4M0a', 'MEMBER')
 ON CONFLICT (email) DO NOTHING;
 
 INSERT INTO tasks (title, description, status, priority, due_date, assignee_id, created_by_id)
